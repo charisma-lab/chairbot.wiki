@@ -4,7 +4,7 @@ A GoPro should be set up from an aerial point of view, the points will need to b
 # Running the Programs
 **Central Server (Laptop)**
 1. Terminal One
-  * `python ~/catkin_ws/src/central_server/main.py`
+   * `python ~/catkin_ws/src/central_server/main.py`
 2. Terminal Two - If chairs are wanted
    Run the commands:
    * `source ~/catkin_ws/devel/setup.bash`
@@ -12,13 +12,13 @@ A GoPro should be set up from an aerial point of view, the points will need to b
    * `export ROS_MASTER_URI=http://192.168.1.64:11311` 
    * `roslaunch neato_node start_all.launch`
 3. Open a browser
-  * Go to: localhost:5000
+   * Go to: localhost:5000
 
 
 **ChairBots - If wanted**
 
 4. Run the commands:
-  * `source ~/catkin_ws/devel/setup.bash`
-  * `export ROS_IP=192.168.1.73`				(local inet IP address)
-  * `export ROS_MASTER_URI=http://192.168.1.64:11311` 	(local inet IP address)
-  * `roslaunch` [desired launch file](https://github.com/CHARISMAlab/chairbot/wiki/Launch-Files)
+   * `source ~/catkin_ws/devel/setup.bash`
+   * `export ROS_IP=192.168.1.73`				(local inet IP address)
+   * `export ROS_MASTER_URI=http://192.168.1.64:11311` 	(local inet IP address)
+   * `roslaunch` [desired launch file](https://github.com/CHARISMAlab/chairbot/wiki/Launch-Files)
