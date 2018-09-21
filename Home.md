@@ -6,12 +6,12 @@ Before you explore the software, feel free to visit this [Chairbot Building Guid
 
 Now that you have your ChairBot, this is what you need to make it do stuff:
 
-* [ChairBot Software Overview](https://github.com/aCHARISMAlab/charibot/wiki/ChairBot-Software-Overview)
-* [Installing ROS](https://github.com/CHARISMAlab/charibot/wiki/Installing-and-configuring-ROS)
-* [Turning ChairBot On](https://github.com/CHARISMAlab/charibot/wiki/Turning-ChairBot-On)
-* [Controlling ChairBot with PS4 Controller](https://github.com/CHARISMAlab/charibot/wiki/Controlling-ChairBot-with-a-PS4-Controller)
-* [Controlling Multiple ChairBots with a PS4 Controller](https://github.com/CHARISMAlab/charibot/wiki/Controlling-Multiple-ChairBots-with-a-PS4-Controller)
-* [Adding an Arduino to ChairBot - Hello World LED](https://github.com/CHARISMAlab/charibot/wiki/Adding-Arduino-and-Sensors)
+* [ChairBot Software Overview](https://github.com/CHARISMAlab/chairbot/wiki/ChairBot-Software-Overview)
+* [Installing ROS](https://github.com/CHARISMAlab/chairbot/wiki/Installing-and-configuring-ROS)
+* [Turning ChairBot On](https://github.com/CHARISMAlab/chairbot/wiki/Turning-ChairBot-On)
+* [Controlling ChairBot with PS4 Controller](https://github.com/CHARISMAlab/chairbot/wiki/Controlling-ChairBot-with-a-PS4-Controller)
+* [Controlling Multiple ChairBots with a PS4 Controller](https://github.com/CHARISMAlab/chairbot/wiki/Controlling-Multiple-ChairBots-with-a-PS4-Controller)
+* [Adding an Arduino to ChairBot - Hello World LED](https://github.com/CHARISMAlab/chairbot/wiki/Adding-Arduino-and-Sensors)
 * [Controlling ChairBot with local Touch Sensors](https://github.com/CHARISMAlab/chairbot/wiki/Controlling-ChairBot-with-local-Touch-Sensors)
 * [Adjusting Seating with local Touch Sensors](https://github.com/CHARISMAlab/charibot/wiki/Adjusting-Seating-with-local-Touch-Sensors)
 * [Using Launch Files](https://github.com/CHARISMAlab/chairbot/wiki/Using-Launch-Files)
