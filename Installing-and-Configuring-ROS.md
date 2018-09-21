@@ -14,7 +14,7 @@ Steps to follow:
 
 2. IN YOUR PC From this directory copy '[central_server](https://github.com/abhiagni11/ChairBots_ROS_system/tree/master/central_server) folder' to where the ROS packages live, i.e. in ~/catkin_ws/src/
 
-3. IN YOUR R-PI Now log into the raspberry pi and copy '[neato_robot](https://github.com/abhiagni11/ChairBots_ROS_system/tree/master/neato_robot) folder' to where the ROS packages live, i.e. in ~/catkin_ws/src
+3. IN YOUR R-PI Now log into the raspberry pi and copy '[neato_robot](https://github.com/CHARISMAlab/chairbot/tree/master/neato_robot) folder' to where the ROS packages live, i.e. in ~/catkin_ws/src
 Step 2 and Step 3 were to copy the files of the ROS packages 'central_server' and 'neato_robot', now we need to build these packages so that ROS knows that these new packages exist (remember tutorial [1.4](http://wiki.ros.org/ROS/Tutorials/BuildingPackages)?), following instructions will help you build these packages.
 
 4. IN YOUR PC Open the terminal and run these commands:
