@@ -21,4 +21,4 @@
 * **Decrease the speed to 0 and hold for 0.5 secs, Increase to 330 and hold for 0.5 secs**
 * _The program will then disable automatic ramping_
 # Programs are unresponsive
-* **Ctrl + C , and restart programs**
+* Ctrl + C , and restart programs
