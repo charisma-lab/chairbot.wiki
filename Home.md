@@ -16,5 +16,5 @@ Now that you have your ChairBot, this is what you need to make it do stuff:
 * [Adjusting Seating with local Touch Sensors](https://github.com/CHARISMAlab/charibot/wiki/Adjusting-Seating-with-local-Touch-Sensors)
 
 [List of all Launch Files](https://github.com/CHARISMAlab/chairbot/wiki/Launch-Files)  
-[Troubleshooting](https://github.com/CHARISMAlab/chairbot/wiki/Troubleshooting) 
-[Appendix of supplies](https://github.com/CHARISMAlab/chairbot/wiki/Appendix)
+[Troubleshooting](https://github.com/CHARISMAlab/chairbot/wiki/Troubleshooting)  
+[Appendix of supplies](https://github.com/CHARISMAlab/chairbot/wiki/Appendix)  
