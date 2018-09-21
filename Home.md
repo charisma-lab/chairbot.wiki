@@ -14,7 +14,6 @@ Now that you have your ChairBot, this is what you need to make it do stuff:
 * [Adding an Arduino to ChairBot - Hello World LED](https://github.com/CHARISMAlab/charibot/wiki/Adding-Arduino-and-Sensors)
 * [Controlling ChairBot with local Touch Sensors](https://github.com/CHARISMAlab/chairbot/wiki/Controlling-ChairBot-with-local-Touch-Sensors)
 * [Adjusting Seating with local Touch Sensors](https://github.com/CHARISMAlab/charibot/wiki/Adjusting-Seating-with-local-Touch-Sensors)
-
 * [Using Launch Files](https://github.com/CHARISMAlab/chairbot/wiki/Using-Launch-Files)
 * [Remote Interface](https://github.com/CHARISMAlab/chairbot/wiki/Remote-Interface)
 * [ChairBot Cafe](https://github.com/CHARISMAlab/chairbot/wiki/ChairBot-Cafe)
