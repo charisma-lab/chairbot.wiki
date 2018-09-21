@@ -1,3 +1,4 @@
+## Adding and Arduino
 Buy an [Arduino UNO](https://www.amazon.com/Arduino-Uno-R3-Microcontroller-A000066/dp/B008GRTSV6/ref=sr_1_6?ie=UTF8&qid=1527998729&sr=8-6&keywords=arduino) (any other arduino would work too), and connect it to R-PI via USB.
 
 IN YOUR R-PI Copy '[sketchbook](https://github.com/CHARISMAlab/chairbot/tree/master/sketchbook/) folder' in your root directory.
@@ -9,7 +10,7 @@ You should see /dev/ttyACM0 or something like that showing up after you connecte
 
 Now that you have an arduino connected to our R-PI, you can upload sketches to it via terminal. Go to the next section to see how to do that.
 
-Adding Touch Sensors
+## Adding Touch Sensors
 We are using Adafruit MPR121 12-Key Capacitive Touch Sensor Breakout board for our ChairBots.
 
 1. Buy the [MPR121 touch sensor by Adafruit](https://www.adafruit.com/product/1982), and [follow these tutorials](https://learn.adafruit.com/adafruit-mpr121-12-key-capacitive-touch-sensor-breakout-tutorial/overview)! Now after following the tutorials you should be able to test the touch sensor working.
