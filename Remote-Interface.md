@@ -21,4 +21,4 @@ A GoPro should be set up from an aerial point of view, the points will need to b
   * `source ~/catkin_ws/devel/setup.bash`
   * `export ROS_IP=192.168.1.73`				(local inet IP address)
   * `export ROS_MASTER_URI=http://192.168.1.64:11311` 	(local inet IP address)
-  * `roslaunch [desired launch file](https://github.com/CHARISMAlab/chairbot/wiki/Launch-Files)`
+  * `roslaunch` [desired launch file](https://github.com/CHARISMAlab/chairbot/wiki/Launch-Files)
