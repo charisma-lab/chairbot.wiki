@@ -11,3 +11,6 @@ These instructions are applicable to the all the guides listed above. Each of th
 * `export ROS_MASTER_URI=http://192.168.1.64:11311` 	(local inet IP address)
 4. Run the desired launch file
 * Ex: roslaunch central_server sub.launch
+* Choose from [this list](https://github.com/CHARISMAlab/chairbot/wiki/Launch-Files)
+
+# ChairBot / Raspberry Pi
