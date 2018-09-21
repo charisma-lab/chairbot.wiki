@@ -1,4 +1,4 @@
-##Installing ROS##
+## Installing ROS
 Once, both the systems are running Ubuntu 16.04, you need to install ROS kinetic on both the machines.
 
 1. You should be able to ssh into the raspberry pi as it is connected to the same WiFi network, in this wiki wherever I mention running a terminal command, I mean to run it in a terminal in which you have ssh-ed into the raspberry pi.
@@ -7,7 +7,7 @@ Once, both the systems are running Ubuntu 16.04, you need to install ROS kinetic
 
 3. Only if you are unfamiliar with ROS, atleast follow tutorials 1.1, 1.2, 1.3 and 1.4 from here. This step will help in understanding and debugging with ROS later.
 
-##Installing ROS-codebase##
+## Installing ROS-codebase
 Steps to follow:
 
 1. Git clone this repository and store it locally, this repo has some folders which need to be placed at different places - in your central PC and the raspberry pi.
@@ -45,7 +45,7 @@ More information about configuring Joy node can be found here.
 
 Now the packages have been installed, in order to run and use them, follow the next sub-section. First we need to configure ROS IP settings:
 
-##Configuring ROS IP settings##
+## Configuring ROS IP settings
 1. First thing is to make sure that the PC and the R-Pi are on the same WiFi network. You can check over terminal by running this command:
 `iwconfig`
 
