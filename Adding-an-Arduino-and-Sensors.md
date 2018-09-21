@@ -21,7 +21,7 @@ We are using Adafruit MPR121 12-Key Capacitive Touch Sensor Breakout board for o
 
 Note: the numbers 00, 01... 06 indicate the channel number on the MPR121 touch sensor (which has 12 channels in total).
 
-
+![](https://github.com/CHARISMAlab/chairbot/raw/master/Images-for-WIKI/sensor01.png)
 ![](https://github.com/CHARISMAlab/chairbot/raw/master/Images-for-WIKI/sensor02.png)
 ![](https://github.com/CHARISMAlab/chairbot/raw/master/Images-for-WIKI/sensor03.png)
 
