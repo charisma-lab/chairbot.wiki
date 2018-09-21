@@ -67,7 +67,7 @@ Now that we know the IP addresses, follow these steps to tell ROS who is the mas
 
 `source ~/catkin_ws/devel/setup.bash`
 
-IN YOUR R-PI, in the terminal run these commands:
+5. IN YOUR R-PI, in the terminal run these commands:
 
 `export ROS_IP=192.168.1.136 //telling ROS the IP of this machine`
 
