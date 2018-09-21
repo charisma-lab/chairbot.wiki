@@ -13,3 +13,5 @@ Then, just like last time, follow these steps for running -
 `roslaunch neato_robot dom.launch` OR `roslaunch neato_robot sub.launch` OR others...
 
 NOTE: If you will check [this folder](https://github.com/CHARISMAlab/chairbot/tree/master/neato_robot/neato_node/launch) in your R-PI, you can find many different launch files, each running different combinations of python-nodes which can be seen by opening a launch file. Node files can be found [here](https://github.com/CHARISMAlab/chairbot/tree/master/neato_robot/neato_node/nodes).
+
+![](https://github.com/CHARISMAlab/chairbot/blob/master/Images-for-WIKI/basic_controller.png)
