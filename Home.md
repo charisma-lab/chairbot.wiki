@@ -17,6 +17,8 @@ Now that you have your ChairBot, this is what you need to make it do stuff:
 * [Using Launch Files](https://github.com/CHARISMAlab/chairbot/wiki/Using-Launch-Files)
 * [Remote Interface](https://github.com/CHARISMAlab/chairbot/wiki/Remote-Interface)
 * [ChairBot Cafe](https://github.com/CHARISMAlab/chairbot/wiki/ChairBot-Cafe)
+* [ChairBot Dance](https://github.com/CHARISMAlab/chairbot/wiki/ChairBot-Dance)
+* [Kaleidoscope Dance](https://github.com/CHARISMAlab/chairbot/wiki/Kaleidoscope-Dance)
 
 [List of all Launch Files](https://github.com/CHARISMAlab/chairbot/wiki/Launch-Files)  
 [Troubleshooting](https://github.com/CHARISMAlab/chairbot/wiki/Troubleshooting)  
