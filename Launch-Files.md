@@ -11,7 +11,7 @@
 **Start_all.launch**
 * Accommodates 4 ChairBots by moving the All ChairBot button to be L1, and Left - ChairBot04
 
-**start_all_joy.launch**
+**start_all_joysticks.launch**
 * Connect up to 4 joysticks to control 4 chairs separately 
 
 **Start_cafe.launch**
