@@ -11,6 +11,9 @@
 **Start_all.launch**
 * Accommodates 4 ChairBots by moving the All ChairBot button to be L1, and Left - ChairBot04
 
+**start_all_joy.launch**
+* Connect up to 4 joysticks to control 4 chairs separately 
+
 **Start_cafe.launch**
 * Accommodates 4 ChairBots, Left - ChairBot04, but there is no All ChairBot button
 * Can be modified to use the Share button
@@ -36,6 +39,11 @@
 
 **Flock-small.launch**
 * The program is the same as flock.launch except for Phase 2 (the variety of shapes are cut down to only their small version
+
+**halloween.launch**
+* Chairs dance to Thriller by Michael Jackson for Halloween 2018 (press the triangle to start the dance at 17s into the song)
+* Square makes the LEDs flash
+* Circle is used for testing small batches of dance code before adding it to the Triangle button
 
 **Host.launch**
 * This program is for the ChairBot that will play the social role of “Host” within the semi-autonomous version of the ChairBot cafe
